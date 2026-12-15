@@ -1,0 +1,6 @@
+image:
+  repository: cr.yandex/${{ secrets.YC_REGISTRY_ID }}/myapp
+  tag: "06f47f162eb673228042a59c63202babd3d072df"   # CI git sha
+  pullPolicy: IfNotPresent
+
+replicaCount: 1
