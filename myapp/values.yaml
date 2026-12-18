@@ -4,3 +4,12 @@ image:
   pullPolicy: IfNotPresent
 
 replicaCount: 1
+
+service:
+  port: 80
+  targetPort: 8080            # порт, который слушает ваше приложение
+
+ingress:
+  enabled: true
+  className: nginx            # должен совпадать с установленным в кластере ingress controller
+  host: ""   
