@@ -1,6 +1,6 @@
 image:
   repository: cr.yandex/${{ secrets.YC_REGISTRY_ID }}/myapp
-  tag: "06f47f162eb673228042a59c63202babd3d072df"   # CI git sha
+  tag: "74104ccc4d29bdf97d3d24d58562a7ac104f8677" # CI git sha
   pullPolicy: IfNotPresent
 
 replicaCount: 1
@@ -12,4 +12,4 @@ service:
 ingress:
   enabled: true
   className: nginx            # должен совпадать с установленным в кластере ingress controller
-  host: ""   
+  host: ""
