@@ -1,15 +1,12 @@
 image:
   repository: cr.yandex/${{ secrets.YC_REGISTRY_ID }}/myapp
-  tag: "74104ccc4d29bdf97d3d24d58562a7ac104f8677" # CI git sha
+  tag: "cc94403883e4fc0e6a0edc78011e60bc446780f7" # CI git sha
   pullPolicy: IfNotPresent
-
 replicaCount: 1
-
 service:
   port: 80
-  targetPort: 8080            # порт, который слушает ваше приложение
-
+  targetPort: 8080 # порт, который слушает ваше приложение
 ingress:
   enabled: true
-  className: nginx            # должен совпадать с установленным в кластере ingress controller
+  className: nginx # должен совпадать с установленным в кластере ingress controller
   host: ""
